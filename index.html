@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claim $250 in Waffle House Savings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #ffffff;
+      color: #111111;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+    }
+
+    /* Logo treatment – yellow tiles inspired by the real sign */
+    .logo {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-bottom: 28px;
+      align-items: center;
+    }
+
+    .logo-row {
+      display: flex;
+      gap: 3px;
+    }
+
+    .tile {
+      background: #FFF200;
+      color: #000000;
+      font-weight: 800;
+      font-size: 18px;
+      width: 28px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 3px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.15);
+      letter-spacing: -0.5px;
+    }
+
+    .tagline {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #555;
+      margin-top: 8px;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 600;
+      color: #111;
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+
+    h1 .highlight {
+      color: #c9a000;
+      font-weight: 700;
+    }
+
+    .subhead {
+      font-size: 15px;
+      color: #555;
+      margin-bottom: 32px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.06), 0 1px 3px rgba(0,0,0,0.04);
+      border: 1px solid #f0f0f0;
+      text-align: left;
+      margin-bottom: 28px;
+    }
+
+    .card-title {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: #888;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .step {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .step:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-num {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      background: #FFF200;
+      color: #000;
+      font-weight: 700;
+      font-size: 13px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .step-text {
+      font-size: 15px;
+      color: #222;
+      padding-top: 3px;
+    }
+
+    .cta {
+      display: block;
+      width: 100%;
+      background: #111;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 16px 24px;
+      border-radius: 50px;
+      text-align: center;
+      transition: background 0.2s ease, transform 0.15s ease;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+    }
+
+    .cta:hover {
+      background: #000;
+      transform: translateY(-1px);
+    }
+
+    .cta:active {
+      transform: translateY(0);
+    }
+
+    /* Subtle warm background accent */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(ellipse at 50% 0%, rgba(255, 242, 0, 0.08) 0%, transparent 60%);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 20px;
+      }
+      .tile {
+        width: 24px;
+        height: 24px;
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Logo -->
+    <div class="logo">
+      <div class="logo-row">
+        <span class="tile">W</span>
+        <span class="tile">A</span>
+        <span class="tile">F</span>
+        <span class="tile">F</span>
+        <span class="tile">L</span>
+        <span class="tile">E</span>
+      </div>
+      <div class="logo-row">
+        <span class="tile">H</span>
+        <span class="tile">O</span>
+        <span class="tile">U</span>
+        <span class="tile">S</span>
+        <span class="tile">E</span>
+      </div>
+      <div class="tagline">Good Food Fast</div>
+    </div>
+
+    <h1>Complete the steps below to claim<br>your <span class="highlight">$250 in Waffle House savings</span></h1>
+    <p class="subhead">Available for a limited time</p>
+
+    <div class="card">
+      <div class="card-title">Steps to Qualify</div>
+      
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-text">Click on “Claim Now”</div>
+      </div>
+      
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-text">Enter your email and basic information</div>
+      </div>
+      
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-text">Complete 4–5 sponsored deals (required)</div>
+      </div>
+      
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-text">Claim your $250 in Waffle House savings</div>
+      </div>
+    </div>
+
+    <a href="https://linkthem.net/?offer_id=2845&aff_id=145283" class="cta" target="_blank" rel="noopener noreferrer">
+      Claim Now
+    </a>
+  </div>
+</body>
+</html>
